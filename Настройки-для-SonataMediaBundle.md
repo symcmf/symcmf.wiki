@@ -38,4 +38,4 @@ _**filesystem**_- параметр, отвечающий за загрузку �
         image:
            resizer: sonata.media.resizer.square
 
-
+Полную информацию о настройке можно найти по ссылке [Advanced configuration (Media Bundle)](https://sonata-project.org/bundles/media/3-x/doc/reference/advanced_configuration.html)
