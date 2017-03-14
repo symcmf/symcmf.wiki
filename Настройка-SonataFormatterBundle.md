@@ -53,14 +53,19 @@
 
                filebrowserBrowseRoute: admin_sonata_media_media_ckeditor_browser
                filebrowserImageBrowseRoute: admin_sonata_media_media_ckeditor_browser
+               
                # Показывать изображения по умолчанию при нажатии кнопки просмотра изображений
                filebrowserImageBrowseRouteParameters:
                   provider: sonata.media.provider.image
                filebrowserUploadRoute: admin_sonata_media_media_ckeditor_upload
                filebrowserUploadRouteParameters:
                   provider: sonata.media.provider.file
+               
                # Загружать файл как изображение при отправке файла из диалогового окна изображений
                filebrowserImageUploadRoute: admin_sonata_media_media_ckeditor_upload
                filebrowserImageUploadRouteParameters:
                   provider: sonata.media.provider.image
                   context: my-context # Необязательно, для загрузки в пользовательском контексте
+
+Подробнее о ckeditor и тонкостях настройки по ссылке [ckeditor](https://sonata-project.org/bundles/formatter/master/doc/reference/ckeditor_medias.html)
+
