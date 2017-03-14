@@ -35,5 +35,5 @@
                name:               sonata_user_profile_form
                validation_groups:  [Profile]
 
-Подробнее о настройке можно найти в в документации к SonataUserBundle: [Advanced configuration](https://sonata-project.org/bundles/user/master/doc/reference/advanced_configuration.html)
+Подробнее о настройке можно найти в документации к SonataUserBundle: [Advanced configuration](https://sonata-project.org/bundles/user/master/doc/reference/advanced_configuration.html)
 
