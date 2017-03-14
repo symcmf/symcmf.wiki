@@ -1,22 +1,23 @@
+
 [Как добавить сайт](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D1%81%D0%B0%D0%B9%D1%82)
 
 [Как добавить меню](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BC%D0%B5%D0%BD%D1%8E)
 
 [Как добавить язык](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D1%8F%D0%B7%D1%8B%D0%BA)
 
-[Как добавить галерею изображения](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B3%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8E-%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9)
+[Как добавить галерею изображений](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B3%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8E-%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9)
 
 [Как добавить media файл](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-media-%D1%84%D0%B0%D0%B9%D0%BB)
 
 [Как добавить категорию](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%83%D1%8E-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8E)
 
-[Как добавить новый тэг](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D1%82%D1%8D%D0%B3-(tag))
+[Как добавить тег](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D1%82%D1%8D%D0%B3-(tag))
 
-[Как создать новую запись](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%83%D1%8E-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C-(post))
+[Как создать запись](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%83%D1%8E-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C-(post))
 
 [Как добавить страницу](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%83%D1%8E-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83)
 
-[Как добавить новый блок](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B1%D0%BB%D0%BE%D0%BA)
+[Как добавить блок](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B1%D0%BB%D0%BE%D0%BA)
 * [Как добавить блок "Menu"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%22Menu%22)
 * [Как добавить блок "Media gallery"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%22Media-gallery%22)
 * [Как добавить блок "RSS feed"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%22RSS-feed%22)
@@ -36,8 +37,8 @@
 
 Настройка Symfony CMF
 * [Как изменить шаблон](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%B8%D1%82%D1%8C-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD)
-* [Настройки SonataAdminBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataAdminBundle)
-* [Настройки SonataBlockBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataBlockBundle)
+* [Настройка SonataAdminBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataAdminBundle)
+* [Настройка SonataBlockBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataBlockBundle)
 * [Настройка SonataFormatterBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataFormatterBundle)
 * [Настройка SonataPageBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataPageBundle)
 * [Настройка SonataSeoBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataSeoBundle)
