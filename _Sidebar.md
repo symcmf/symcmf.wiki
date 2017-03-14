@@ -1,3 +1,12 @@
+[Как добавить страницу](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%BD%D0%BE%D0%B2%D1%83%D1%8E-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83)
+* [Как добавить блок "Menu"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%22Menu%22)
+* [Как добавить блок "Media gallery"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%22Media-gallery%22)
+* [Как добавить блок "RSS feed"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%22RSS-feed%22)
+* [Как добавить блок "Template"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%22Template%22)
+* [Как добавить блок "Media"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%E2%80%9CMedia%E2%80%9D)
+* [Как добавить блок "Rich text"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%E2%80%9CRich-text%E2%80%9D)
+* [Как добавить блок "Simple text"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%E2%80%9CSimple-text%E2%80%9D)
+* [Как добавить блок "Feature media"](https://github.com/symcmf/symcmf/wiki/%D0%9A%D0%B0%D0%BA-%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%B8%D1%82%D1%8C-%D0%B1%D0%BB%D0%BE%D0%BA-%22Feature-media%22)
 
 Настройка Symfony CMF
 * [Настройки SonataAdminBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataAdminBundle)
