@@ -1,4 +1,5 @@
-_**Настройки Symfony CMF**_
+
+Настройка Symfony CMF
 * [Настройки SonataAdminBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataAdminBundle)
 * [Настройки SonataBlockBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataBlockBundle)
 * [Настройка SonataFormatterBundle](https://github.com/symcmf/symcmf/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-SonataFormatterBundle)
