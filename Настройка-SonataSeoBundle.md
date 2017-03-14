@@ -56,5 +56,5 @@
             # product categories
             - { connection: doctrine.dbal.default_connection, route: sonata_catalog_category, parameters: {category_id: null, category_slug: null}, query: "SELECT id as category_id, slug as category_slug, updated_at as lastmod, 'weekly' as changefreq, '0.5' as priority FROM classification__category WHERE enabled = true" }
 
-Более подробная информация о формировании sitemap описана в по ссылке [sitemap configuration](https://sonata-project.org/bundles/seo/2-x/doc/reference/sitemap.html)
+Более подробная информация о формировании sitemap описана по ссылке [sitemap configuration](https://sonata-project.org/bundles/seo/2-x/doc/reference/sitemap.html)
 
