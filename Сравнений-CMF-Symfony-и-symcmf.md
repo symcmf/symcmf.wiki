@@ -1,5 +1,5 @@
 Чтобы показать актуальность данной разработки было проведено сравнение систем :
-[CMF Symfony](http://cmf.symfony.com/) и [Symcmf](https://github.com/symcmf/symcmf/)
+[cmf-symfony](http://cmf.symfony.com/) и [Symcmf](https://github.com/symcmf/symcmf/)
 
 | Feature | [CMF Symfony](http://cmf.symfony.com/)  | Характеристики | [Symcmf](https://github.com/symcmf/symcmf/) | Характеристики  |
 | -------------| ------------- | ------------- | ------------- | ------------- |
